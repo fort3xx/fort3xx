@@ -12,6 +12,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ... You can reach me by phone or email: 801-971-5889, jakemccombs83@gmail.com
 - 😄 Pronouns ...He/Him
 -->  Some strengths... I am reliable, able to communicate along with being observant.
----> My values... I value peoples privacy, their right to have their data being secure and doing the right thing.
-----> I know that my strengths, values and interests will be vital to protecting and securing peoples valuable data.
+Hello, my name is Jake. I love helping people whenever I have the chance. I am passionate about protecting peoples privacy along with their data. I also love technology.
 
